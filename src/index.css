@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+
+/* 
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-xl: 1200px;
+  --breakpoint-lg: 1080px;
+  --breakpoint-mg-lg: 991px;
+  --breakpoint-md: 768px;
+  --breakpoint-sm: 576px;
+  --breakpoint-xs: 480px;
+  --breakpoint-2xs: 340px;
+
+} */ 
+/* @theme {
+  --breakpoint-*: initial;
+  --breakpoint-xl: 80rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-mg-lg: 56rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-sm: 40rem;
+  --breakpoint-xs: 32rem;
+  --breakpoint-2xs: 28rem;
+
+} */
+
+/* 
+   @theme : {
+    
+    screens : {
+      'xl': {'max': '1200px'},
+      'lg': {'max': '1080px'},
+      'mg-lg': {'max': '991px'},
+      'md': {'max': '1200px'},
+      'sm': {'max': '1200px'},
+      'xs': {'max': '1200px'},
+      '2xs': {'max': '1200px'}
+      
+} 
+
+
+
+   } */
